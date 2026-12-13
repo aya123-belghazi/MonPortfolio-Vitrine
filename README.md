@@ -93,7 +93,7 @@ L'objectif pédagogique du projet : comprendre comment **relier PHP à une base 
 **BELGHAZI Aya** — Développeuse Full Stack
 
 - LinkedIn : [linkedin.com/in/aya-belghazi](https://linkedin.com/in/aya-belghazi/)
-- E-mail : belghaziaya92@gmail.com
+- E-mail : ayabelghazi263@gmail.com
 
 ---
 
